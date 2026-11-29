@@ -40,7 +40,7 @@ Run `nix develop` to start the development environment, then run `just install` 
 
 We also provide a dev container configuration ([devcontainer.json](./.devcontainer.example/devcontainer.json)) with Nix and Docker (DinD) installed.
 
-## ⌨️ Adding a new template
+## Adding a new template
 
 You can add a new template as follows:
 
