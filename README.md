@@ -4,7 +4,7 @@
 
 Personal [Dev Container Templates](https://containers.dev/implementors/templates/).
 
-## 📋 Using templates
+## Using templates
 
 You can see the list of available templates and their contents in the [src](./src) directory. To use a template, run the following commands:
 
@@ -33,10 +33,10 @@ If you use VS Code with the [Dev Containers](https://marketplace.visualstudio.co
 
 ![VS Code - New Dev Container](docs/vscode-new-devcontainer-from-template.png)
 
-## 🧑‍💻 Development
+## Development
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for development instructions.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
